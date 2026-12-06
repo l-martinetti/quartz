@@ -1,12 +1,12 @@
 ---
-title: Yomika Kurose
+title: Yomika Kagetsuki
 tags:
   - personaggi/npc
 ---
 
 ![[assets/DEND/yomika-kurose.png|400]]
 
-Yomika Kurose guida la nave ornata di ossa che emerge dalla nebbia nella [[Sessione 14#La nave delle ossa|sessione 14]]. Dalla prua domanda se abbia trovato nuovi schiavi per la sua ciurma. Percy risponde che lui, Elias e Ninazù saliranno a bordo.
+Yomika Kagetsuki guida la nave ornata di ossa che emerge dalla nebbia nella [[Sessione 14#La nave delle ossa|sessione 14]]. Dalla prua domanda se abbia trovato nuovi schiavi per la sua ciurma. Percy risponde che lui, Elias e Ninazù saliranno a bordo.
 
 ## L’equipaggio di zombi
 

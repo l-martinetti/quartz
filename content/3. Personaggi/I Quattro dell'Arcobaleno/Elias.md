@@ -42,7 +42,7 @@ Nella [[Sessione 14|sessione 14]], dopo la notte al rifugio, Elias è di nuovo i
 
 ## La fine dell’avventura
 
-Nella [[Sessione 15|sessione 15]] Elias si presenta a [[Yomika Kurose|Yomika Kurose]] come ex diplomatico dell’Impero Infinito e propone di mettere le proprie capacità al servizio del campo avversario. Alla fortezza racconta al [[Capitano Kurose|capitano Kurose]] dell’agguato e del rifugio con il faro. Nella sua cella appare l’[[Assassino di Elias|aggressore]] che lo chiama «Giuda» e gli chiede conto della sua fedeltà. Elias respinge un tentativo di sondargli i ricordi, poi l’aggressore lo trafigge al petto e gli sussurra parole rimaste riservate. Elias muore nella sua cella. È l’ultima scena del suo percorso come personaggio giocante.
+Nella [[Sessione 15|sessione 15]] Elias si presenta a [[Yomika Kagetsuki]] come ex diplomatico dell’Impero Infinito e propone di mettere le proprie capacità al servizio del campo avversario. Alla fortezza racconta al [[Capitano Kurose|capitano Kurose]] dell’agguato e del rifugio con il faro. Nella sua cella appare l’[[Assassino di Elias|aggressore]] che lo chiama «Giuda» e gli chiede conto della sua fedeltà. Elias respinge un tentativo di sondargli i ricordi, poi l’aggressore lo trafigge al petto e gli sussurra parole rimaste riservate. Elias muore nella sua cella. È l’ultima scena del suo percorso come personaggio giocante.
 
 - [[Sessione 15#L’agguato nella cella di Elias|L’ultima scena di Elias]]
 

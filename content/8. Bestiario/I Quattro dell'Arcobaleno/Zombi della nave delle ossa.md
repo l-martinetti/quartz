@@ -7,7 +7,7 @@ tags: ["bestiario"]
 
 ## Descrizione
 
-Equipaggio di [[Yomika Kurose|Yomika Kurose]]. Gli zombi hanno pelle grigia, ferite ricucite, artigli e talismani gialli sulla fronte.
+Equipaggio di [[Yomika Kagetsuki]]. Gli zombi hanno pelle grigia, ferite ricucite, artigli e talismani gialli sulla fronte.
 
 ## Incontro
 

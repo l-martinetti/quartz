@@ -8,7 +8,7 @@ title: Sessione 14 — La nave delle ossa
 
 Dopo la fuga di Shiro, al rifugio dei [[Corvi Rossi|Corvi Rossi]] Merimbor trova un registro con i nomi dei quattro e un biglietto che ordina di trattenere un elfo e riportarlo vivo alla fenditura. Si riconosce nella descrizione e decide di aspettare al rifugio.
 
-Percy, Elias e Ninazù partono su una zattera verso l’isola a mezzaluna. Dopo ore di navigazione li investe la nebbia e si ritrovano circondati. A prua di una nave ornata di ossa, Yomika Kurose parla di nuovi schiavi per la ciurma. Alcuni zombi si aggrappano alla zattera, Percy dice che saliranno a bordo e Ninazù intona una preghiera. La risposta di Yomika resta da giocare.
+Percy, Elias e Ninazù partono su una zattera verso l’isola a mezzaluna. Dopo ore di navigazione li investe la nebbia e si ritrovano circondati. A prua di una nave ornata di ossa, Yomika Kagetsuki parla di nuovi schiavi per la ciurma. Alcuni zombi si aggrappano alla zattera, Percy dice che saliranno a bordo e Ninazù intona una preghiera. La risposta di Yomika resta da giocare.
 
 ## Resoconto integrale
 
@@ -46,7 +46,7 @@ Ninazù invitò chi poteva a volare via, ma Percy si rifiutò di lasciarlo indie
 
 ### La nave delle ossa
 
-Quando la nebbia si aprì, apparve una nave di foggia orientale con lunghe file di ossa appese ai parapetti. A prua c’era [[Yomika Kurose|Yomika Kurose]]. Dietro di lei si muovevano gli [[Yomika Kurose#L’equipaggio di zombi|zombi della ciurma]], dalla pelle grigia, con ferite ricucite, artigli e talismani gialli sulla fronte. Alle spalle della zattera si avvicinò una piccola imbarcazione a vela con una sola persona a bordo. La [[Figura con la maschera di volpe|figura tatuata con la maschera di volpe]] rimase a osservare.
+Quando la nebbia si aprì, apparve una nave di foggia orientale con lunghe file di ossa appese ai parapetti. A prua c’era [[Yomika Kagetsuki|Yomika Kurose]]. Dietro di lei si muovevano gli [[Yomika Kagetsuki#L’equipaggio di zombi|zombi della ciurma]], dalla pelle grigia, con ferite ricucite, artigli e talismani gialli sulla fronte. Alle spalle della zattera si avvicinò una piccola imbarcazione a vela con una sola persona a bordo. La [[Figura con la maschera di volpe|figura tatuata con la maschera di volpe]] rimase a osservare.
 
 La donna domandò se avesse trovato nuovi schiavi per la sua ciurma. Quattro o cinque servitori si gettarono in acqua e si aggrapparono alla zattera. Percy si alzò e disse che sarebbero saliti a bordo. Ninazù gettò via il mantello, mostrando le cicatrici e il dente che gli sporgeva dal ventre, poi unì le mani e intonò a gran voce una preghiera.
 

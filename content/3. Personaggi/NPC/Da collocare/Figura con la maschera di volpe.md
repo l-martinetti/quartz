@@ -10,7 +10,7 @@ Figura tatuata che porta una maschera di volpe come segno distintivo. Il suo nom
 
 ## Primo incontro e posizione
 
-Nella [[Sessione 14#La nave delle ossa|sessione 14]] arriva alle spalle della zattera di Percy, Elias e Ninazù su una piccola imbarcazione a vela, di cui è l’unica persona a bordo. Quando la nave di [[Yomika Kurose|Yomika Kurose]] emerge dalla nebbia, la figura rimane a osservare dalla propria imbarcazione.
+Nella [[Sessione 14#La nave delle ossa|sessione 14]] arriva alle spalle della zattera di Percy, Elias e Ninazù su una piccola imbarcazione a vela, di cui è l’unica persona a bordo. Quando la nave di [[Yomika Kagetsuki]] emerge dalla nebbia, la figura rimane a osservare dalla propria imbarcazione.
 
 Nella [[Sessione 15#La proposta di Elias e l’approdo alla fortezza|sessione 15]] segue la nave di Yomika fino alla fortezza, parla brevemente con lei al molo e riprende il mare.
 

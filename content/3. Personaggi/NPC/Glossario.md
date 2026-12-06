@@ -157,5 +157,5 @@ Indice alfabetico delle schede degli NPC e delle figure nominate.
 
 ## Y
 
-- [[3. Personaggi/NPC/Da collocare/Yomika Kurose|Yomika Kurose]]
+- [[Yomika Kagetsuki|Yomika Kagetsuki]]
 - [[3. Personaggi/NPC/Gli amici di GoatPeak/Adeban/Yoori|Yoori]]

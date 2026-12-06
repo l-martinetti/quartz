@@ -44,6 +44,6 @@ Nella [[Sessione 14|sessione 14]], Ninazù propone di costruire una zattera, dà
 
 ## Prigioniero nella fortezza
 
-Nella [[Sessione 15|sessione 15]], durante il colloquio sulla nave di [[Yomika Kurose|Yomika Kurose]], Ninazù indica il faro come ultimo luogo in cui ha visto Merimbor. Nelle segrete della fortezza parla con Verral e offre di mostrarle il proprio serpente. Quando una figura appare nella cella di Elias, Ninazù tenta due volte di fermarla con la magia. L’aggressore uccide il serpente che sta entrando nella cella e trafigge Elias anche dopo che Ninazù ha reso incandescente l’impugnatura dello stocco.
+Nella [[Sessione 15|sessione 15]], durante il colloquio sulla nave di [[Yomika Kagetsuki]], Ninazù indica il faro come ultimo luogo in cui ha visto Merimbor. Nelle segrete della fortezza parla con Verral e offre di mostrarle il proprio serpente. Quando una figura appare nella cella di Elias, Ninazù tenta due volte di fermarla con la magia. L’aggressore uccide il serpente che sta entrando nella cella e trafigge Elias anche dopo che Ninazù ha reso incandescente l’impugnatura dello stocco.
 
 - [[Stato attuale#Nelle segrete della fortezza|Dove siamo rimasti]]

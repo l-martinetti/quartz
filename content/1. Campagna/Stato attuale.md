@@ -6,7 +6,7 @@ title: Stato attuale — I Quattro dell'Arcobaleno
 
 ## Nelle segrete della fortezza
 
-[[Percy|Percy]] e [[Ninazù|Ninazù]] sono rinchiusi in celle separate e vicine nella fortezza della fenditura, occupata dall’[[Impero del Dragone di Giada|Impero del Dragone di Giada]]. Le armi e gran parte dell’equipaggiamento dei prigionieri sono stati presi sulla nave di [[Yomika Kurose|Yomika Kurose]]. Nelle segrete hanno ricevuto cibo, acqua, coperte e luce.
+[[Percy|Percy]] e [[Ninazù|Ninazù]] sono rinchiusi in celle separate e vicine nella fortezza della fenditura, occupata dall’[[Impero del Dragone di Giada|Impero del Dragone di Giada]]. Le armi e gran parte dell’equipaggiamento dei prigionieri sono stati presi sulla nave di [[Yomika Kagetsuki|Yomika Kurose]]. Nelle segrete hanno ricevuto cibo, acqua, coperte e luce.
 
 Il [[Capitano Kurose|capitano Kurose]] prevedeva di trattenerli per alcuni giorni, fino alla conclusione delle operazioni. [[Istria Verral]] studia la fenditura e riferisce che lo squarcio sta dando problemi. Alcuni sogni le hanno fatto cercare un uomo con un serpente.
 

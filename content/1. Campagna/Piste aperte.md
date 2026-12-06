@@ -7,7 +7,7 @@ Chi è l’[[Assassino di Elias|assassino di Elias]], che lo ha chiamato «Giuda
 
 ## La nave delle ossa
 
-[[Yomika Kurose|Yomika Kurose]] ha consegnato i prigionieri alla fortezza. Al molo ha parlato con l’[[Figura con la maschera di volpe|uomo con la maschera di volpe]], che è poi ripartito e ha prelevato Merimbor al rifugio. Che accordo li lega e perché l’uomo cerca Merimbor? Da dove è arrivato il [[Leone bianco alato|leone bianco alato]] che ha attaccato la loro barca? Resta anche da capire il rapporto tra la ciurma, l’[[Isonade|Isonade]] e [[Hundun|Hundun]]. [[Sessione 15#La proposta di Elias e l’approdo alla fortezza|Lo scambio al molo]] · [[Sessione 15#La maschera di volpe torna al faro|La traversata di Merimbor]]
+[[Yomika Kagetsuki]] ha consegnato i prigionieri alla fortezza. Al molo ha parlato con l’[[Figura con la maschera di volpe|uomo con la maschera di volpe]], che è poi ripartito e ha prelevato Merimbor al rifugio. Che accordo li lega e perché l’uomo cerca Merimbor? Da dove è arrivato il [[Leone bianco alato|leone bianco alato]] che ha attaccato la loro barca? Resta anche da capire il rapporto tra la ciurma, l’[[Isonade|Isonade]] e [[Hundun|Hundun]]. [[Sessione 15#La proposta di Elias e l’approdo alla fortezza|Lo scambio al molo]] · [[Sessione 15#La maschera di volpe torna al faro|La traversata di Merimbor]]
 
 ## Il registro, Shiro e il faro
 

@@ -21,7 +21,7 @@ title: Bestiario — I Quattro dell’Arcobaleno
 
 - [[Isonade|Isonade]] — la creatura marina accanto alla zattera.
 - [[Hundun|Hundun]] — la creatura alata apparsa fra i lampi.
-- [[Zombi della nave delle ossa|Zombi della nave delle ossa]] — la ciurma di Yomika Kurose.
+- [[Zombi della nave delle ossa|Zombi della nave delle ossa]] — la ciurma di Yomika Kagetsuki.
 
 ## Verso la fortezza della fenditura
 
