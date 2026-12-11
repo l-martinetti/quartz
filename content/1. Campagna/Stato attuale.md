@@ -2,30 +2,36 @@
 title: Stato attuale — I Quattro dell'Arcobaleno
 ---
 
-*Ultimo punto documentato: fine della [[Sessione 15|sessione 15]].*
+*Ultimo punto documentato: fine della [[Sessione 16|sessione 16]].*
 
 ## Nelle segrete della fortezza
 
-[[Percy|Percy]] e [[Ninazù|Ninazù]] sono rinchiusi in celle separate e vicine nella fortezza della fenditura, occupata dall’[[Impero del Dragone di Giada|Impero del Dragone di Giada]]. Le armi e gran parte dell’equipaggiamento dei prigionieri sono stati presi sulla nave di [[Yomika Kagetsuki|Yomika Kurose]]. Nelle segrete hanno ricevuto cibo, acqua, coperte e luce.
+[[Percy]], [[Ninazù]] e [[Merimbor]] sono in celle separate nella [[Fortezza della fenditura|fortezza della fenditura]]. Percy e Ninazù sono ancora privi delle armi confiscate sulla nave di [[Yomika Kagetsuki|Yomika]]. Merimbor ha consegnato la bacchetta alle guardie al suo arrivo. Il [[Capitano Kurose|capitano Kurose]] ha lasciato sei guardie davanti alle celle. Vael ha aggiunto una delle sue creature presso ciascun prigioniero.
 
-Il [[Capitano Kurose|capitano Kurose]] prevedeva di trattenerli per alcuni giorni, fino alla conclusione delle operazioni. [[Istria Verral]] studia la fenditura e riferisce che lo squarcio sta dando problemi. Alcuni sogni le hanno fatto cercare un uomo con un serpente.
+L’[[Assassino di Elias|assassino]] ha promesso a Percy e Ninazù di tornare alle prime luci dell’alba per farli uscire. Kurose sa dell’avvertimento e ritiene possibile la presenza di un infiltrato nel forte.
 
-- [[Sessione 15#L’interrogatorio del capitano Kurose|L’interrogatorio]]
-- [[Sessione 15#Verral e la fenditura|La visita di Verral]]
+- [[Sessione 16#Di nuovo nelle segrete|Il ricongiungimento dei tre prigionieri]]
+- [[Piste aperte#L’aggressore di Elias|La promessa dell’assassino]]
 
 ## Elias dopo l’agguato
 
-L’[[Assassino di Elias|assassino di Elias]], armato di uno stocco dalla lama viola, è apparsa nella cella di [[Elias|Elias]] e lo ha interrogato sulla sua fedeltà e su quanto aveva detto al capitano. [[Ninazù|Ninazù]] ha tentato di fermarla. La figura ha trafitto Elias al petto e gli ha sussurrato parole rimaste riservate. **Elias è morto nella sua cella.** Con questa scena si conclude la sua avventura con il gruppo.
+[[Elias]] è morto nella [[Sessione 15#L’agguato nella cella di Elias|sessione 15]]. Nella sessione successiva Ninazù ha provato a rianimarlo e gli ha rivolto parole di commiato. Vael ha trasformato il cadavere in una creatura di carne, che si è alzata al suo comando e lo ha seguito fuori dalle segrete.
 
-- [[Sessione 15#L’agguato nella cella di Elias|La scena finale]]
-- [[Piste aperte#L’aggressore di Elias|L’identità e il movente dell’aggressore]]
+- [[Sessione 16#L’addio a Elias|L’addio di Ninazù]]
+- [[Sessione 16#Vael e il corpo di Elias|L’intervento di Vael]]
 
-## Merimbor in mare
+## Merimbor e Verral
 
-L’[[Figura con la maschera di volpe|uomo con la maschera di volpe]] ha portato via [[Merimbor|Merimbor]] dal rifugio. Durante la traversata un leone bianco alato ha distrutto gran parte della barca. Merimbor ha mandato la creatura sott’acqua con la magia e l’uomo lo ha raccolto dal mare. **Merimbor è ancora in mare, trasportato verso la fortezza dall’uomo che corre sulla superficie dell’acqua.** Ha riconosciuto la fortezza in lontananza.
+L’[[Figura con la maschera di volpe|uomo con la maschera di volpe]] ha portato Merimbor al pontile. Prima di essere condotto nelle segrete, l’elfo ha accettato di aiutare [[Istria Verral]] a studiare la fenditura in cambio di protezione. Verral ritiene che il serpente nero e il segno del pugnale possano collegare Merimbor ai suoi sogni. Per il momento Kurose lo ha fatto rinchiudere con gli altri in attesa di chiarimenti.
 
-- [[Sessione 15#La maschera di volpe torna al faro|Dal rifugio alla traversata]]
-- [[Sessione 14#Il registro e il biglietto|L’ordine di riportare l’elfo alla fenditura]]
+- [[Sessione 16#Merimbor davanti a Kurose e Verral|L’intesa con Kurose e Verral]]
+
+## Noa a Nansei
+
+Noa è a [[Nansei]] con [[Teren]]. Il [[Grand Duca Hamonet|granduca Hamonet]] intende guidare la flotta all’alba per attirare le difese del forte e [[Rexyra]] sosterrà l’attacco da un’altra direzione. Teren e Noa intendono entrare di nascosto, cercare Merimbor a partire dalle segrete e raggiungere con lui la fenditura. Noa dovrà proteggere Teren e Merimbor durante il rituale. La ritirata prevista è in volo sul leone alato, con la copertura di Hamonet.
+
+- [[Sessione 16#La riunione a Nansei|Il piano d’assalto]]
+- [[Sessione 16#L’incarico di Noa|L’incarico e il punto di ripresa]]
 
 ## Dopo l’agguato
 
@@ -71,4 +77,4 @@ Percy voleva tornare dalle [[Lame Selvagge|Lame Selvagge]] a [[5. Luoghi/Eupharo
 
 - [[Luoghi di interesse di Veldmark|Luoghi di interesse di Veldmark]]
 - [[Piste aperte|Piste e domande aperte]]
-- [[Sessione 15|Cronaca della sessione 15]]
+- [[Sessione 16|Cronaca della sessione 16]]

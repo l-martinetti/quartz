@@ -46,4 +46,6 @@ Nella [[Sessione 14|sessione 14]], trova un registro e un biglietto che ordina d
 
 Nella [[Sessione 15|sessione 15]] Merimbor studia il cerchio rituale e mostra al suo [[Serpente nero di Merimbor|serpente nero]] la direzione della fenditura. Osserva di nascosto un equipaggio rifornirsi al rifugio e ispeziona brevemente l’Ago di Rame. L’indomani, mentre improvvisa una zattera, l’[[Figura con la maschera di volpe|uomo con la maschera di volpe]] lo vede anche da invisibile, lo porta via e lo lega all’albero maestro. Un leone bianco alato spezza la barca. Merimbor si libera, manda la creatura sott’acqua con la magia e viene raccolto dall’uomo, che lo trasporta verso la fortezza correndo sul mare.
 
-- [[Stato attuale#Merimbor in mare|Dove siamo rimasti]]
+Nella [[Sessione 16#Merimbor davanti a Kurose e Verral|sessione 16]] raggiunge il forte, consegna la bacchetta e accetta di aiutare Verral nello studio della fenditura in cambio di protezione. Nelle segrete scopre la morte di Elias e viene rinchiuso in una cella vicino a Percy e Ninazù.
+
+- [[Stato attuale#Merimbor e Verral|Dove siamo rimasti]]

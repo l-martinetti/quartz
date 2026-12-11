@@ -5,9 +5,11 @@ title: Piste e domande aperte
 
 Chi è l’[[Assassino di Elias|assassino di Elias]], che lo ha chiamato «Giuda» prima di ucciderlo? Gli ha chiesto conto di quanto detto al capitano Kurose. Il Master ha precisato che Elias è stato scelto per una ragione specifica. Il movente, lo schieramento dell’aggressore e le sue ultime parole restano riservati. [[Sessione 15#L’agguato nella cella di Elias|L’agguato nelle segrete]]
 
+Dopo aver ucciso Elias, la figura promette a Percy e Ninazù di tornare all’alba per farli uscire. Perché intende aiutarli? Vael ha poi trasformato il corpo di Elias in una creatura di carne che ha portato via. Vael ha parlato della famiglia Vane e ha accennato a un errore di gioventù di Elias. Che cosa sa e che cosa intende fare con la creatura? [[Sessione 16#L’addio a Elias|La promessa dell’assassino]] · [[Sessione 16#Vael e il corpo di Elias|L’intervento di Vael]]
+
 ## La nave delle ossa
 
-[[Yomika Kagetsuki]] ha consegnato i prigionieri alla fortezza. Al molo ha parlato con l’[[Figura con la maschera di volpe|uomo con la maschera di volpe]], che è poi ripartito e ha prelevato Merimbor al rifugio. Che accordo li lega e perché l’uomo cerca Merimbor? Da dove è arrivato il [[Leone bianco alato|leone bianco alato]] che ha attaccato la loro barca? Resta anche da capire il rapporto tra la ciurma, l’[[Isonade|Isonade]] e [[Hundun|Hundun]]. [[Sessione 15#La proposta di Elias e l’approdo alla fortezza|Lo scambio al molo]] · [[Sessione 15#La maschera di volpe torna al faro|La traversata di Merimbor]]
+[[Yomika Kagetsuki]] ha consegnato i prigionieri alla fortezza. Al molo ha parlato con l’[[Figura con la maschera di volpe|uomo con la maschera di volpe]], che è poi ripartito e ha prelevato Merimbor al rifugio. L’uomo ha consegnato Merimbor alla fortezza. Che accordo lo lega a Yomika? Teren riferisce di aver mandato un compagno a recuperare l’elfo e dice che il proprio leone alato è tornato senza aver portato a termine il compito. Potrebbe essere il [[Leone bianco alato|leone]] incontrato da Merimbor. [[Sessione 16#L’incarico di Noa|Il racconto di Teren]]. Resta anche da capire il rapporto tra la ciurma, l’[[Isonade|Isonade]] e [[Hundun|Hundun]]. [[Sessione 15#La proposta di Elias e l’approdo alla fortezza|Lo scambio al molo]] · [[Sessione 15#La maschera di volpe torna al faro|La traversata di Merimbor]]
 
 ## Il registro, Shiro e il faro
 
@@ -17,15 +19,17 @@ Il diario di bordo avverte che la nebbia sulla rotta di Nansei può far perdere 
 
 ## Le maschere di corvo
 
-Le [[Figure incappucciate e mascherate|figure]] hanno attaccato il gruppo nella [[Sessione 12|sessione 12]] insieme all’uomo senza maschera e allo spettro coronato. La sala delle quattro lanterne fa parte di un antico rifugio dei [[Corvi Rossi|Corvi Rossi]]. Le maschere ricordano quelle dell’ordine, che combatteva la non morte. Gli assalitori vestivano di nero e si servivano di uno spettro. Restano da chiarire la loro identità, la loro affiliazione e il significato delle parole «fare pulizia». [[Sessione 13#Il rifugio e il sospetto su Merimbor|Gli stendardi e le maschere]]
+**Pista risolta.** I **Senzavolto**, detti anche **Corvi Neri**, sono l’ordine al servizio dell’[[Impero Infinito]] a cui appartenevano le [[Figure incappucciate e mascherate|figure mascherate]] dell’agguato nella sala delle quattro lanterne.
 
-Il capo sembrava cercare proprio Merimbor. Il biglietto trovato al rifugio ordina di trattenere l’elfo già stato sull’isola e di riportarlo vivo alla fenditura. Chi ha scritto l’ordine, e chi usa oggi il rifugio? Merimbor sospetta di [[Rexyra|Rexyra]] e aveva espresso il timore che [[Ramia|Ramia]] avesse indagato. Percy osserva che le informazioni sull’incarico potrebbero essere finite in altre mani. [[Sessione 14#Il registro e il biglietto|Il biglietto e i sospetti]]
+Nella [[Sessione 16#L’incarico di Noa|sessione 16]], [[Teren]] rivela a Noa che il [[Generale Senris|generale Senris]] ha ordinato ai Senzavolto di catturare [[Merimbor]] e consegnarlo a Teren. L’obiettivo era portare l’elfo vivo alla fenditura, dove Teren contava di coinvolgerlo nel rituale per chiuderla. Il [[Sessione 14#Il registro e il biglietto|biglietto trovato al rifugio]] indicava già Merimbor come la persona da riportare viva alla fenditura.
 
 ## Lo squarcio e il Custode
 
 La fenditura si trova sull’isola a mezzaluna, a sud del rifugio. Merimbor sospetta che la scoperta della spedizione con [[Rexyra|Rexyra]] abbia un legame con il portale delle [[5. Luoghi/Vorsundeth/Miniere dell’Abisso/index|Miniere dell’Abisso]] e con il [[Paradiso artificiale del laboratorio|mondo artificiale]] alimentato con le anime. Che cosa lo lega alla creatura serpentina e a che cosa si riferisce l’iscrizione sul Custode? [[Sessione 13#La carta nautica e il segreto di Merimbor|Il racconto di Merimbor]]
 
 Verral studia la fenditura per capire che cosa ci sia dall’altro lato e dice che lo squarcio sta dando problemi. I suoi sogni le hanno indicato un uomo con un serpente. Il [[Serpente nero di Merimbor|serpente di Merimbor]] si è proteso verso l’isola, ma Verral dubita che il suo portatore sia la persona che attende. Chi sta cercando e che cosa ha visto nei sogni? [[Sessione 15#Verral e la fenditura|Il racconto di Verral]]
+
+Dopo aver visto il serpente nero, Verral ritiene che Merimbor possa aiutarla ad aprire il passaggio. Nei sogni compariva anche un pugnale, di cui Merimbor le mostra il segno sull’addome. Teren, dal canto suo, vuole raggiungere la fenditura con Merimbor per un rituale nell’ambito di un’operazione che mira a chiuderla. Le intenzioni di Verral e Teren sono note a personaggi diversi. [[Sessione 16#Merimbor davanti a Kurose e Verral|La proposta a Merimbor]] · [[Sessione 16#L’incarico di Noa|Il compito di Noa]]
 
 ## La spedizione e le altre piste
 

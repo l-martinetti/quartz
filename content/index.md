@@ -9,13 +9,13 @@ title: L’Eco dei Fuochi Antichi
 Benvenuti nell’archivio della campagna e della sua ambientazione. Qui trovate luoghi, NPC, creature, organizzazioni e ricordi delle sessioni, con le distinzioni tra ciò che è stato **osservato**, ciò che resta **da confermare** e ciò che è conosciuto dello sfondo di gioco.
 
 > [!info] Dove siamo rimasti · I Quattro dell'Arcobaleno
-> **Percy e Ninazù sono prigionieri nella fortezza della fenditura.** [[Elias|Elias Vane]] è morto nell’agguato nella sua cella. Merimbor è ancora in mare, diretto verso la fortezza con l’[[Figura con la maschera di volpe|uomo dalla maschera di volpe]].
+> **L’assalto alla fortezza è previsto per l’alba.** [[Percy]], [[Ninazù]] e [[Merimbor]] sono nelle segrete. A [[Nansei]], Noa e [[Teren]] si preparano a entrare nel forte mentre la flotta di Hamonet impegna le difese.
 
 ## Prima della prossima sessione
 
-- [[Stato attuale|Riprendi il filo]] — le segrete e l’avvicinamento di Merimbor.
-- [[Sessione 15|Leggi la sessione 15]] — dalla nave delle ossa all’agguato nella fortezza.
-- [[Piste aperte|Segui le piste]] — l’aggressore di Elias, la maschera di volpe e la fenditura.
+- [[Stato attuale|Riprendi il filo]] — i prigionieri nella fortezza e il compito di Noa.
+- [[Sessione 16|Leggi la sessione 16]] — dall’addio a Elias ai preparativi per l’assalto.
+- [[Piste aperte|Segui le piste]] — la promessa dell’assassino, Vael e la fenditura.
 
 ## Apri l’atlante
 

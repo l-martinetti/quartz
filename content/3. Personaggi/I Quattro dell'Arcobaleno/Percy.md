@@ -48,4 +48,6 @@ Quando Ninazù invita chi può a volare via, Percy si rifiuta di lasciarlo indie
 
 Nella [[Sessione 15|sessione 15]] gli zombi di [[Yomika Kagetsuki]] sequestrano le armi e gli effetti di Percy. Il suo fermaglio rimane al suo posto. Percy propone a Yomika che il gruppo possa avere interessi comuni contro l’Impero Infinito e cita i contatti di Merimbor. Davanti al capitano Kurose prova a dissuaderlo dal far prelevare l’elfo, spiegando che gli resterebbe difficile ottenere la sua collaborazione. Nelle segrete consiglia di aspettare e di misurare le informazioni da condividere. È ancora nella sua cella quando Elias viene trafitto.
 
+Nella [[Sessione 16#Di nuovo nelle segrete|sessione 16]] chiede conto della morte di Elias a Verral e a Kurose. Riferisce al capitano dell’avvertimento per l’alba e della creatura di carne comparsa dopo il colpo. Resta in cella anche dopo l’arrivo di Merimbor.
+
 - [[Stato attuale#Nelle segrete della fortezza|Dove siamo rimasti]]

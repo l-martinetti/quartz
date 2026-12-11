@@ -6,10 +6,11 @@ title: Sessione 15 — La fortezza della fenditura
 
 ## Ripresa rapida
 
-- [[Percy]] e [[Ninazù]] sono in celle separate e vicine nelle segrete della [[Fortezza della fenditura|fortezza della fenditura]], occupata dall’[[Impero del Dragone di Giada]]. Le loro armi e il grosso dell’equipaggiamento sono stati presi sulla nave di [[Yomika Kagetsuki|Yomika]].
-- [[Elias]] è morto nella sua cella, trafitto al petto da una [[Assassino di Elias|figura con uno stocco viola]]. È la sua ultima scena come personaggio giocante. Ninazù ha tentato di fermare l’aggressore e ha visto il colpo. La figura ha chiamato Elias «Giuda» e gli ha sussurrato un ultimo messaggio rimasto riservato.
-- [[Merimbor]] è ancora in mare, trasportato verso la stessa fortezza dall’[[Figura con la maschera di volpe|uomo con la maschera di volpe]], che corre sulla superficie dell’acqua. La loro barca è andata in pezzi. Merimbor ha già riconosciuto la fortezza in lontananza.
-- Il [[Capitano Kurose|capitano Kurose]] aveva previsto di tenere i prigionieri nelle segrete per diversi giorni e di interrogarli ancora dopo le operazioni. [[Istria Verral]] sta studiando la fenditura, che ora dà problemi, e i suoi sogni l’hanno messa sulle tracce di una persona con un serpente.
+[[Percy]] e [[Ninazù]], spogliati delle armi e di gran parte dell’equipaggiamento sulla nave di [[Yomika Kagetsuki|Yomika]], sono rinchiusi in celle vicine nella [[Fortezza della fenditura|fortezza della fenditura]], occupata dall’[[Impero del Dragone di Giada]]. Il [[Capitano Kurose|capitano Kurose]] conta di interrogarli di nuovo al termine delle operazioni. Nelle segrete li visita [[Istria Verral]], che studia lo squarcio e riferisce che sta dando problemi. I suoi sogni l’hanno messa sulle tracce di un uomo con un serpente.
+
+Una [[Assassino di Elias|figura con uno stocco viola]] compare nella cella di [[Elias]], lo chiama «Giuda» e lo uccide con un colpo al petto. Ninazù assiste al colpo dopo aver tentato di fermare l’aggressore. Le ultime parole che la figura sussurra a Elias rimangono riservate. È la scena che chiude la sua avventura come personaggio giocante.
+
+Intanto [[Merimbor]] è ancora in mare. Dopo la distruzione della loro barca, l’[[Figura con la maschera di volpe|uomo con la maschera di volpe]] lo trasporta correndo sull’acqua. Merimbor ha riconosciuto la fortezza in lontananza.
 
 ## Resoconto integrale
 
@@ -94,5 +95,6 @@ La figura avvicina lo stocco. Ninazù tenta ancora di fermarla e porta l’impug
 Questa scena sancisce la fine delle avventure di [[Elias|Elias Vane]] con il nostro gruppo.
 
 - [[Sessione 14|Sessione 14]]
+- [[Sessione 16|Sessione 16]]
 - [[Stato attuale|Stato attuale]]
 - [[Piste aperte|Piste e domande aperte]]

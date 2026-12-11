@@ -29,6 +29,10 @@ Nella [[Sessione 14|sessione 14]] il registro e il biglietto al rifugio indicano
 
 Nella [[Sessione 15|sessione 15]] Yomika porta Percy, Elias e Ninazù alla fortezza occupata dall’[[Impero del Dragone di Giada|Impero del Dragone di Giada]]. Dopo l’interrogatorio del capitano Kurose, i tre finiscono nelle segrete, dove Verral chiede del serpente di Merimbor e parla delle sue ricerche sulla fenditura. L’[[Assassino di Elias|aggressore di Elias]] appare nella sua cella e lo uccide. Percy e Ninazù restano prigionieri. La [[Figura con la maschera di volpe|figura con la maschera di volpe]] ha prelevato Merimbor al rifugio e lo sta portando alla fortezza via mare.
 
+### Alla vigilia dell’assalto
+
+Nella [[Sessione 16|sessione 16]] Merimbor arriva alla fortezza, parla con Kurose e Verral e raggiunge Percy e Ninazù nelle segrete. L’assassino di Elias promette di tornare all’alba e Vael trasforma il cadavere di Elias in una delle sue creature. Intanto la cronaca introduce [[Sessione 16#L’arrivo di Noa a Nansei|Noa]], giunto a Nansei con Hamonet. La flotta si prepara ad attaccare la fortezza. Noa e Teren dovranno recuperarvi Merimbor e raggiungere la fenditura.
+
 ## Gli Amici di GoatPeak · Le vie degli Eroi
 
 ### La Ferita nel Cielo
