@@ -8,7 +8,7 @@ title: Sessione 15 — La fortezza della fenditura
 
 [[Percy]] e [[Ninazù]], spogliati delle armi e di gran parte dell’equipaggiamento sulla nave di [[Yomika Kagetsuki|Yomika]], sono rinchiusi in celle vicine nella [[Fortezza della fenditura|fortezza della fenditura]], occupata dall’[[Impero del Dragone di Giada]]. Il [[Capitano Kurose|capitano Kurose]] conta di interrogarli di nuovo al termine delle operazioni. Nelle segrete li visita [[Istria Verral]], che studia lo squarcio e riferisce che sta dando problemi. I suoi sogni l’hanno messa sulle tracce di un uomo con un serpente.
 
-Una [[Assassino di Elias|figura con uno stocco viola]] compare nella cella di [[Elias]], lo chiama «Giuda» e lo uccide con un colpo al petto. Ninazù assiste al colpo dopo aver tentato di fermare l’aggressore. Le ultime parole che la figura sussurra a Elias rimangono riservate. È la scena che chiude la sua avventura come personaggio giocante.
+Una [[Assassino di Elias|figura con uno stocco viola]] compare nella cella di [[Elias]], lo chiama «Giuda» e lo uccide con un colpo al petto. Ninazù assiste al colpo dopo aver tentato di fermare l’aggressore. La figura gli sussurra: «Noi siamo i Silenziatori, per il Generale Senris portiamo il silenzio ai suoi avversari». È la scena che chiude la sua avventura come personaggio giocante.
 
 Intanto [[Merimbor]] è ancora in mare. Dopo la distruzione della loro barca, l’[[Figura con la maschera di volpe|uomo con la maschera di volpe]] lo trasporta correndo sull’acqua. Merimbor ha riconosciuto la fortezza in lontananza.
 

@@ -3,7 +3,7 @@ title: Piste e domande aperte
 ---
 ## L’aggressore di Elias
 
-Chi è l’[[Assassino di Elias|assassino di Elias]], che lo ha chiamato «Giuda» prima di ucciderlo? Gli ha chiesto conto di quanto detto al capitano Kurose. Il Master ha precisato che Elias è stato scelto per una ragione specifica. Il movente, lo schieramento dell’aggressore e le sue ultime parole restano riservati. [[Sessione 15#L’agguato nella cella di Elias|L’agguato nelle segrete]]
+Chi è l’[[Assassino di Elias|assassino di Elias]], che lo ha chiamato «Giuda» prima di ucciderlo? Gli ha chiesto conto di quanto detto al capitano Kurose. Il Master ha precisato che Elias è stato scelto per una ragione specifica. L’aggressore ha rivelato di appartenere ai Silenziatori, che agiscono per il [[Generale Senris]]. Restano da chiarire la sua identità e il motivo specifico per cui ha scelto Elias. [[Sessione 15#L’agguato nella cella di Elias|L’agguato nelle segrete]]
 
 Dopo aver ucciso Elias, la figura promette a Percy e Ninazù di tornare all’alba per farli uscire. Mantiene l’appuntamento, assale le guardie delle segrete e sparisce durante lo scontro. Perché ha attaccato la guarnigione dopo aver ucciso Elias? [[Sessione 17#L’alba nelle segrete|Il ritorno della figura con lo stocco]] Vael ha poi trasformato il corpo di Elias in una creatura di carne che ha portato via. Vael ha parlato della famiglia Vane e ha accennato a un errore di gioventù di Elias. Che cosa sa e che cosa intende fare con la creatura? [[Sessione 16#L’addio a Elias|La promessa dell’assassino]] · [[Sessione 16#Vael e il corpo di Elias|L’intervento di Vael]]
 
