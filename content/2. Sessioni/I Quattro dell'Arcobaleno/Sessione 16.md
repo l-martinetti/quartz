@@ -22,7 +22,7 @@ Ninazù si inginocchia e intona una preghiera. L’aria si muove attorno al corp
 
 ### L’arrivo di Noa a Nansei
 
-La scena torna indietro di due o tre giorni rispetto all’arrivo di Merimbor al forte. Dopo almeno una settimana di viaggio, con diversi scali e un tratto d’alto mare fuori dalle rotte segnate, una nave con le insegne dell’[[Impero Infinito]] entra nel porto di [[Nansei]]. Dal ponte, il [[Grand Duca Hamonet|granduca Hamonet]] e Noa osservano la città dai tetti viola. Noa è un orco alto, dalla pelle pallida, con un mantello, una corazza incisa e un lungo spadone al fianco.
+La scena torna indietro di due o tre giorni rispetto all’arrivo di Merimbor al forte. Dopo almeno una settimana di viaggio, con diversi scali e un tratto d’alto mare fuori dalle rotte segnate, una nave con le insegne dell’[[Impero Infinito]] entra nel porto di [[Nansei]]. Dal ponte, il [[Grand Duca Hamonet|granduca Hamonet]] e [[Noa]] osservano la città dai tetti viola. Noa è un orco alto, dalla pelle pallida, con un mantello, una corazza incisa e un lungo spadone al fianco.
 
 La ciurma sbarca sotto gli sguardi diffidenti degli abitanti. Dal molo Hamonet scambia un cenno d’intesa con [[Teren]], il giovane elfo dai tatuaggi argentati e dalla gemma in fronte, noto come Dodicesimo dei [[13 Dragoni]]. I due proseguono senza fermarsi a parlare con lui. Al cancello li attende la [[Mirae Soryn|Custode del Porto, Mirae Soryn]], scortata da guardie dal volto nascosto. Hamonet le assicura che i suoi uomini resteranno in città per poco tempo e le risparmieranno ulteriori disagi. Poi affida l’equipaggio al nostromo, con l’ordine di sistemarlo nelle locande e attendere istruzioni.
 
@@ -69,5 +69,6 @@ Teren propone di entrare di nascosto, cominciare dalle segrete e cercare Merimbo
 Dopo il colloquio e il pranzo, Noa passeggia per Nansei, si esercita per poco con la spada e torna a osservare il mare. Verso sera la nebbia avvolge il porto e parte della città. Noa vede persone che avanzano in silenzio verso una caverna sulla montagna oltre l’abitato. La sessione si chiude alla vigilia dell’assalto. Percy, Ninazù e Merimbor sono ancora nelle segrete, mentre Noa attende l’indomani a Nansei.
 
 - [[Sessione 15|Sessione 15]]
+- [[Sessione 17|Sessione 17]]
 - [[Stato attuale|Stato attuale]]
 - [[Piste aperte|Piste e domande aperte]]

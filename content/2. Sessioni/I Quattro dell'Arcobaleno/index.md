@@ -1,7 +1,7 @@
 ---
 title: Sessioni — I Quattro dell'Arcobaleno
 ---
-La compagnia dei Quattro dell'Arcobaleno si è formata con [[Elias]], [[Merimbor]], [[Percy]] e [[Ninazù]]. La [[Sessione 16|sessione 16]] introduce [[Sessione 16#L’arrivo di Noa a Nansei|Noa]] dopo la morte di Elias.
+La compagnia dei Quattro dell'Arcobaleno si è formata con [[Elias]], [[Merimbor]], [[Percy]] e [[Ninazù]]. La [[Sessione 16|sessione 16]] introduce [[Noa]] dopo la morte di Elias.
 
 | Sessione | Nota                 | Titolo                     |
 | -------- | -------------------- | -------------------------- |
@@ -21,8 +21,9 @@ La compagnia dei Quattro dell'Arcobaleno si è formata con [[Elias]], [[Merimbor
 | 14       | [[Sessione 14]]      | La nave delle ossa         |
 | 15       | [[Sessione 15]]      | La fortezza della fenditura |
 | 16       | [[Sessione 16]]      | Alla vigilia dell’assalto |
+| 17       | [[Sessione 17]]      | Oltre la fenditura        |
 
 - [[Stato attuale|Stato attuale]]
-- [[Sessione 16#Ripresa rapida|Ultima giocata: sessione 16]]
+- [[Sessione 17#Ripresa rapida|Ultima giocata: sessione 17]]
 - [[Piste aperte|Piste e domande aperte]]
 - [[8. Bestiario/I Quattro dell'Arcobaleno/index|Bestiario dei Quattro dell’Arcobaleno]]

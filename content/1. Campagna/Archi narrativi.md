@@ -31,7 +31,11 @@ Nella [[Sessione 15|sessione 15]] Yomika porta Percy, Elias e Ninazù alla forte
 
 ### Alla vigilia dell’assalto
 
-Nella [[Sessione 16|sessione 16]] Merimbor arriva alla fortezza, parla con Kurose e Verral e raggiunge Percy e Ninazù nelle segrete. L’assassino di Elias promette di tornare all’alba e Vael trasforma il cadavere di Elias in una delle sue creature. Intanto la cronaca introduce [[Sessione 16#L’arrivo di Noa a Nansei|Noa]], giunto a Nansei con Hamonet. La flotta si prepara ad attaccare la fortezza. Noa e Teren dovranno recuperarvi Merimbor e raggiungere la fenditura.
+Nella [[Sessione 16|sessione 16]] Merimbor arriva alla fortezza, parla con Kurose e Verral e raggiunge Percy e Ninazù nelle segrete. L’assassino di Elias promette di tornare all’alba e Vael trasforma il cadavere di Elias in una delle sue creature. Intanto la cronaca introduce [[Noa]], giunto a Nansei con Hamonet. La flotta si prepara ad attaccare la fortezza. Noa e Teren dovranno recuperarvi Merimbor e raggiungere la fenditura.
+
+### Oltre la fenditura
+
+Nella [[Sessione 17|sessione 17]] la flotta di Hamonet attacca la fortezza mentre Teren e Noa raggiungono i prigionieri. Nella camera della fenditura, Merimbor allarga il passaggio e segue la [[Magister di Ammaliamento]] insieme a Verral. Vael riconosce in Percy un fuoco derivato da uno dei Fuochi Antichi. Teren lo sottrae a Vael sciogliendo il patto con [[Malakor]]. Percy, Ninazù, Noa e Teren attraversano a loro volta lo squarcio, che si richiude dietro di loro.
 
 ## Gli Amici di GoatPeak · Le vie degli Eroi
 

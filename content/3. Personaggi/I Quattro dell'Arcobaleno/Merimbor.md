@@ -48,4 +48,6 @@ Nella [[Sessione 15|sessione 15]] Merimbor studia il cerchio rituale e mostra al
 
 Nella [[Sessione 16#Merimbor davanti a Kurose e Verral|sessione 16]] raggiunge il forte, consegna la bacchetta e accetta di aiutare Verral nello studio della fenditura in cambio di protezione. Nelle segrete scopre la morte di Elias e viene rinchiuso in una cella vicino a Percy e Ninazù.
 
+Nella [[Sessione 17#Merimbor apre il passaggio|sessione 17]] lascia le segrete con Teren e raggiunge la camera della fenditura. Mentre Teren prepara la chiusura, Merimbor immerge il braccio nello squarcio. Il passaggio si allarga e ne esce la [[Magister di Ammaliamento]] dell’Accademia Fuori dal Tempo. Merimbor accetta il suo invito e la segue oltre la fenditura insieme a Verral.
+
 - [[Stato attuale#Merimbor e Verral|Dove siamo rimasti]]

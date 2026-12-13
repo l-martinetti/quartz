@@ -5,7 +5,7 @@ title: Piste e domande aperte
 
 Chi è l’[[Assassino di Elias|assassino di Elias]], che lo ha chiamato «Giuda» prima di ucciderlo? Gli ha chiesto conto di quanto detto al capitano Kurose. Il Master ha precisato che Elias è stato scelto per una ragione specifica. Il movente, lo schieramento dell’aggressore e le sue ultime parole restano riservati. [[Sessione 15#L’agguato nella cella di Elias|L’agguato nelle segrete]]
 
-Dopo aver ucciso Elias, la figura promette a Percy e Ninazù di tornare all’alba per farli uscire. Perché intende aiutarli? Vael ha poi trasformato il corpo di Elias in una creatura di carne che ha portato via. Vael ha parlato della famiglia Vane e ha accennato a un errore di gioventù di Elias. Che cosa sa e che cosa intende fare con la creatura? [[Sessione 16#L’addio a Elias|La promessa dell’assassino]] · [[Sessione 16#Vael e il corpo di Elias|L’intervento di Vael]]
+Dopo aver ucciso Elias, la figura promette a Percy e Ninazù di tornare all’alba per farli uscire. Mantiene l’appuntamento, assale le guardie delle segrete e sparisce durante lo scontro. Perché ha attaccato la guarnigione dopo aver ucciso Elias? [[Sessione 17#L’alba nelle segrete|Il ritorno della figura con lo stocco]] Vael ha poi trasformato il corpo di Elias in una creatura di carne che ha portato via. Vael ha parlato della famiglia Vane e ha accennato a un errore di gioventù di Elias. Che cosa sa e che cosa intende fare con la creatura? [[Sessione 16#L’addio a Elias|La promessa dell’assassino]] · [[Sessione 16#Vael e il corpo di Elias|L’intervento di Vael]]
 
 ## La nave delle ossa
 
@@ -30,6 +30,12 @@ La fenditura si trova sull’isola a mezzaluna, a sud del rifugio. Merimbor sosp
 Verral studia la fenditura per capire che cosa ci sia dall’altro lato e dice che lo squarcio sta dando problemi. I suoi sogni le hanno indicato un uomo con un serpente. Il [[Serpente nero di Merimbor|serpente di Merimbor]] si è proteso verso l’isola, ma Verral dubita che il suo portatore sia la persona che attende. Chi sta cercando e che cosa ha visto nei sogni? [[Sessione 15#Verral e la fenditura|Il racconto di Verral]]
 
 Dopo aver visto il serpente nero, Verral ritiene che Merimbor possa aiutarla ad aprire il passaggio. Nei sogni compariva anche un pugnale, di cui Merimbor le mostra il segno sull’addome. Teren, dal canto suo, vuole raggiungere la fenditura con Merimbor per un rituale nell’ambito di un’operazione che mira a chiuderla. Le intenzioni di Verral e Teren sono note a personaggi diversi. [[Sessione 16#Merimbor davanti a Kurose e Verral|La proposta a Merimbor]] · [[Sessione 16#L’incarico di Noa|Il compito di Noa]]
+
+Merimbor ha immerso il braccio nella fenditura e ne è uscita una donna evanescente, la [[Magister di Ammaliamento]] dell’Accademia Fuori dal Tempo. La figura ha invitato lui e Verral a seguirla come apprendisti. L’altro gruppo ha intravisto un edificio fra le stelle dopo aver attraversato lo stesso varco. Che cosa intende insegnare ai due apprendisti e dove conduce il passaggio? [[Sessione 17#La scelta di Merimbor|La partenza di Merimbor e Verral]] · [[Sessione 17#La seconda traversata|La seconda traversata]]
+
+## Il fuoco di Percy
+
+Vael riconosce in [[Percy]] un fuoco derivato da uno dei Fuochi Antichi e sostiene che Percy gli serva per una guerra più grande. Che natura ha quel fuoco e che ruolo intende assegnargli Vael? [[Sessione 17#Il fuoco di Percy|L’incontro con Vael]]
 
 ## La spedizione e le altre piste
 

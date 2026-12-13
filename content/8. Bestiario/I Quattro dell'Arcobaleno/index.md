@@ -26,5 +26,8 @@ title: Bestiario — I Quattro dell’Arcobaleno
 ## Verso la fortezza della fenditura
 
 - [[Leone bianco alato]] — la creatura che raggiunge la barca di Merimbor.
+- [[Famfrit]] — l’evocazione di ghiaccio di Teren.
+- [[Malakor]] — il demone che apre il varco nelle segrete.
+- [[Membra di Nuros]] — le creature di carne al servizio di Vael-Korun.
 
 [[2. Sessioni/I Quattro dell'Arcobaleno/index|Diario dei Quattro dell’Arcobaleno]]

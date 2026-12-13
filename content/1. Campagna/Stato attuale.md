@@ -2,36 +2,34 @@
 title: Stato attuale — I Quattro dell'Arcobaleno
 ---
 
-*Ultimo punto documentato: fine della [[Sessione 16|sessione 16]].*
+*Ultimo punto documentato: fine della [[Sessione 17|sessione 17]].*
 
-## Nelle segrete della fortezza
+## Oltre la fenditura
 
-[[Percy]], [[Ninazù]] e [[Merimbor]] sono in celle separate nella [[Fortezza della fenditura|fortezza della fenditura]]. Percy e Ninazù sono ancora privi delle armi confiscate sulla nave di [[Yomika Kagetsuki|Yomika]]. Merimbor ha consegnato la bacchetta alle guardie al suo arrivo. Il [[Capitano Kurose|capitano Kurose]] ha lasciato sei guardie davanti alle celle. Vael ha aggiunto una delle sue creature presso ciascun prigioniero.
+[[Percy]], [[Ninazù]], [[Teren]] e [[Noa]] hanno attraversato la fenditura mentre [[Vael-korun|Vael]] e le [[Membra di Nuros]] avanzavano. Percy è passato per primo. [[Famfrit]], l’evocazione di ghiaccio di Teren, ha alzato un muro a copertura della ritirata. Alle loro spalle, il [[Il Gufo|Gufo]] ha decapitato [[Malakor]] dopo che Teren aveva sciolto il patto con il demone.
 
-L’[[Assassino di Elias|assassino]] ha promesso a Percy e Ninazù di tornare alle prime luci dell’alba per farli uscire. Kurose sa dell’avvertimento e ritiene possibile la presenza di un infiltrato nel forte.
+**Il passaggio si è richiuso dietro di loro.** Fra le stelle hanno intravisto un edificio lontano, simile a una scuola o a un’accademia. Il ricongiungimento con Merimbor e Verral resta da giocare.
 
-- [[Sessione 16#Di nuovo nelle segrete|Il ricongiungimento dei tre prigionieri]]
-- [[Piste aperte#L’aggressore di Elias|La promessa dell’assassino]]
-
-## Elias dopo l’agguato
-
-[[Elias]] è morto nella [[Sessione 15#L’agguato nella cella di Elias|sessione 15]]. Nella sessione successiva Ninazù ha provato a rianimarlo e gli ha rivolto parole di commiato. Vael ha trasformato il cadavere in una creatura di carne, che si è alzata al suo comando e lo ha seguito fuori dalle segrete.
-
-- [[Sessione 16#L’addio a Elias|L’addio di Ninazù]]
-- [[Sessione 16#Vael e il corpo di Elias|L’intervento di Vael]]
+- [[Sessione 17#La seconda traversata|La traversata e il punto di ripresa]]
 
 ## Merimbor e Verral
 
-L’[[Figura con la maschera di volpe|uomo con la maschera di volpe]] ha portato Merimbor al pontile. Prima di essere condotto nelle segrete, l’elfo ha accettato di aiutare [[Istria Verral]] a studiare la fenditura in cambio di protezione. Verral ritiene che il serpente nero e il segno del pugnale possano collegare Merimbor ai suoi sogni. Per il momento Kurose lo ha fatto rinchiudere con gli altri in attesa di chiarimenti.
+[[Merimbor]] ha immerso il braccio nella fenditura mentre Teren preparava il rituale per sigillarla. Lo squarcio si è allargato e ne è uscita la [[Magister di Ammaliamento]] dell’Accademia Fuori dal Tempo. La figura ha fatto sedere Teren e ha restituito, per un istante, l’aspetto di carne umana al braccio di [[Istria Verral|Verral]]. Merimbor e Verral l’hanno seguita oltre il passaggio come apprendisti. L’ultima scena mostra ciò che intravede il secondo gruppo. La destinazione di Merimbor e Verral resta da vedere.
 
-- [[Sessione 16#Merimbor davanti a Kurose e Verral|L’intesa con Kurose e Verral]]
+- [[Sessione 17#La scelta di Merimbor|La scelta di Merimbor e Verral]]
 
-## Noa a Nansei
+## Percy e Vael
 
-Noa è a [[Nansei]] con [[Teren]]. Il [[Grand Duca Hamonet|granduca Hamonet]] intende guidare la flotta all’alba per attirare le difese del forte e [[Rexyra]] sosterrà l’attacco da un’altra direzione. Teren e Noa intendono entrare di nascosto, cercare Merimbor a partire dalle segrete e raggiungere con lui la fenditura. Noa dovrà proteggere Teren e Merimbor durante il rituale. La ritirata prevista è in volo sul leone alato, con la copertura di Hamonet.
+Prima di attraversare, Percy aveva cercato una via di fuga nel corridoio e si era imbattuto in [[Capitano Kurose|Kurose]], [[Vael-korun|Vael]] e il [[Il Gufo|Gufo]]. Vael ha riconosciuto in Percy **un fuoco derivato da uno dei Fuochi Antichi**. Teren lo ha sottratto alla presa di Vael sciogliendo il patto con Malakor. Percy ha preso due spade comuni al corpo di guardia. Le sue spade di famiglia restano da recuperare.
 
-- [[Sessione 16#La riunione a Nansei|Il piano d’assalto]]
-- [[Sessione 16#L’incarico di Noa|L’incarico e il punto di ripresa]]
+- [[Sessione 17#Il fuoco di Percy|L’incontro con Vael]]
+
+## Elias dopo l’agguato
+
+L’avventura di [[Elias]] come personaggio giocante è terminata con la sua morte nella [[Sessione 15#L’agguato nella cella di Elias|sessione 15]]. Nella successiva, [[Ninazù]] gli ha rivolto parole di commiato e Vael ha trasformato il cadavere in una creatura di carne. Durante la fuga della sessione 17, Percy ha riconosciuto la pallina trasparente di Elias sulle scale. Più tardi, una delle creature di Vael ha fatto apparire una pallina identica e gliel’ha lanciata.
+
+- [[Elias#La fine dell’avventura|La conclusione della storia di Elias]]
+- [[Sessione 17#La zanna di lupo e la pallina di Elias|La pallina sulle scale]]
 
 ## Dopo l’agguato
 
@@ -77,4 +75,4 @@ Percy voleva tornare dalle [[Lame Selvagge|Lame Selvagge]] a [[5. Luoghi/Eupharo
 
 - [[Luoghi di interesse di Veldmark|Luoghi di interesse di Veldmark]]
 - [[Piste aperte|Piste e domande aperte]]
-- [[Sessione 16|Cronaca della sessione 16]]
+- [[Sessione 17|Cronaca della sessione 17]]

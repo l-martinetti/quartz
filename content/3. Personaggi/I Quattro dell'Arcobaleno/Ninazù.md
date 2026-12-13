@@ -48,4 +48,6 @@ Nella [[Sessione 15|sessione 15]], durante il colloquio sulla nave di [[Yomika K
 
 Nella [[Sessione 16#L’addio a Elias|sessione 16]] attraversa le sbarre in forma di topo per raggiungere Elias. Tenta di rianimarlo con la magia e con un rito, poi gli rivolge parole di commiato. Le guardie lo riportano nella sua cella dopo il ricongiungimento con Merimbor.
 
-- [[Stato attuale#Nelle segrete della fortezza|Dove siamo rimasti]]
+Nella [[Sessione 17|sessione 17]] prova a bloccare la figura con lo stocco mentre [[Malakor]] gli apre la cella. Nella camera della fenditura cerca di allontanare Verral dalla [[Magister di Ammaliamento]]. Quando Merimbor decide di seguirla, Ninazù lo saluta e gli augura buona fortuna. Attraversa la fenditura più tardi con Percy, Noa e Teren.
+
+- [[Stato attuale#Oltre la fenditura|Dove siamo rimasti]]

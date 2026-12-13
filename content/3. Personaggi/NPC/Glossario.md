@@ -72,6 +72,7 @@ Indice alfabetico delle schede degli NPC e delle figure nominate.
 
 - [[3. Personaggi/NPC/Gli amici di GoatPeak/Adeban/Il coboldo di Thyris|Il coboldo di Thyris]]
 - [[3. Personaggi/NPC/Gli amici di GoatPeak/Crocevia/Il Grigio|Il Grigio]]
+- [[3. Personaggi/NPC/I Quattro dell’Arcobaleno/Fortezza della fenditura/Il Gufo|Il Gufo]]
 
 - [[3. Personaggi/NPC/I Quattro dell’Arcobaleno/Fortezza della fenditura/Istria Verral|Istria Verral]]
 
@@ -93,6 +94,7 @@ Indice alfabetico delle schede degli NPC e delle figure nominate.
 
 ## M
 
+- [[3. Personaggi/NPC/I Quattro dell’Arcobaleno/Fortezza della fenditura/Magister di Ammaliamento|Magister di Ammaliamento]]
 - [[3. Personaggi/NPC/Gli amici di GoatPeak/Eupharos/Maive|Maive]]
 - [[3. Personaggi/NPC/Altre terre/Nansei e Kaishin/Mirae Soryn|Mirae Soryn]]
 - [[3. Personaggi/NPC/Altre terre/Monarca della Valle|Monarca della Valle]]

@@ -50,4 +50,6 @@ Nella [[Sessione 15|sessione 15]] gli zombi di [[Yomika Kagetsuki]] sequestrano 
 
 Nella [[Sessione 16#Di nuovo nelle segrete|sessione 16]] chiede conto della morte di Elias a Verral e a Kurose. Riferisce al capitano dell’avvertimento per l’alba e della creatura di carne comparsa dopo il colpo. Resta in cella anche dopo l’arrivo di Merimbor.
 
-- [[Stato attuale#Nelle segrete della fortezza|Dove siamo rimasti]]
+Nella [[Sessione 17|sessione 17]] esce dalle segrete e si arma con due spade comuni. Incontra [[Vael-korun|Vael-Korun]] in compagnia di [[Capitano Kurose|Kurose]] e del [[Il Gufo|Gufo]]. Vael riconosce in lui un fuoco derivato da uno dei Fuochi Antichi. Teren lo sottrae alla sua presa sciogliendo il patto con [[Malakor]]. Percy è il primo del secondo gruppo a varcare lo squarcio.
+
+- [[Stato attuale#Oltre la fenditura|Dove siamo rimasti]]

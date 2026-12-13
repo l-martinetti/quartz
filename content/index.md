@@ -9,13 +9,13 @@ title: L’Eco dei Fuochi Antichi
 Benvenuti nell’archivio della campagna e della sua ambientazione. Qui trovate luoghi, NPC, creature, organizzazioni e ricordi delle sessioni, con le distinzioni tra ciò che è stato **osservato**, ciò che resta **da confermare** e ciò che è conosciuto dello sfondo di gioco.
 
 > [!info] Dove siamo rimasti · I Quattro dell'Arcobaleno
-> **L’assalto alla fortezza è previsto per l’alba.** [[Percy]], [[Ninazù]] e [[Merimbor]] sono nelle segrete. A [[Nansei]], Noa e [[Teren]] si preparano a entrare nel forte mentre la flotta di Hamonet impegna le difese.
+> **La fenditura si è richiusa alle spalle del gruppo.** [[Merimbor]] e [[Istria Verral|Verral]] hanno seguito la [[Magister di Ammaliamento]]. [[Percy]], [[Ninazù]], [[Noa]] e [[Teren]] sono passati più tardi e hanno intravisto un edificio fra le stelle.
 
 ## Prima della prossima sessione
 
-- [[Stato attuale|Riprendi il filo]] — i prigionieri nella fortezza e il compito di Noa.
-- [[Sessione 16|Leggi la sessione 16]] — dall’addio a Elias ai preparativi per l’assalto.
-- [[Piste aperte|Segui le piste]] — la promessa dell’assassino, Vael e la fenditura.
+- [[Stato attuale|Riprendi il filo]] — i due gruppi oltre la fenditura.
+- [[Sessione 17|Leggi la sessione 17]] — dall’assalto alla fortezza alla traversata della fenditura.
+- [[Piste aperte|Segui le piste]] — il fuoco di Percy, Vael e gli apprendisti della Magister.
 
 ## Apri l’atlante
 
