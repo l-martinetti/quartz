@@ -2,6 +2,8 @@
 title: Noa
 ---
 
+![[assets/DEND/noa.png|400]]
+
 Noa è un orco alto, dalla pelle pallida. Porta un mantello, una corazza incisa e un lungo spadone. Compare per la prima volta accanto al [[Grand Duca Hamonet|granduca Hamonet]] nell’arco della [[Fortezza della fenditura|fortezza della fenditura]].
 
 ## L’arrivo a Nansei
