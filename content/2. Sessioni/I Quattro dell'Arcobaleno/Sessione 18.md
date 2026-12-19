@@ -120,8 +120,6 @@ Merimbor ammette di non ricordare più che cosa abbia perduto. Rammenta però la
 
 Merimbor chiede a Verral e alla Magister se intendano accompagnarlo e invita Verral a fare attenzione. Varca la soglia e vede davanti a sé delle piume bianche scendere lentamente. Si gira d’istinto mentre il portone si richiude e scorge una creatura dall’aspetto non umano e dal sorriso scomposto. La figura si rallegra che il tempio sia finalmente aperto, poiché intende depredarlo. La sessione termina su questa apparizione.
 
-*La grafia del nome della donna dei Corvi Rossi rimane da confermare (Ligna nel resoconto, possibile Livia). L’immagine della creatura finale è stata mostrata durante la partita e la sua identità resta sconosciuta.*
-
 - [[Sessione 17|Sessione 17]]
 - [[Stato attuale|Stato attuale]]
 - [[Piste aperte|Piste e domande aperte]]
