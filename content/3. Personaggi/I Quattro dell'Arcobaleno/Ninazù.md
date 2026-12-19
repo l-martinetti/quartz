@@ -50,4 +50,10 @@ Nella [[Sessione 16#L’addio a Elias|sessione 16]] attraversa le sbarre in form
 
 Nella [[Sessione 17|sessione 17]] prova a bloccare la figura con lo stocco mentre [[Malakor]] gli apre la cella. Nella camera della fenditura cerca di allontanare Verral dalla [[Magister di Ammaliamento]]. Quando Merimbor decide di seguirla, Ninazù lo saluta e gli augura buona fortuna. Attraversa la fenditura più tardi con Percy, Noa e Teren.
 
+## Nella landa del tempo
+
+Nella [[Sessione 18#L’arrivo di Percy, Ninazù, Noa e Teren|sessione 18]] Ninazù nota stelle che si spengono e riappaiono, impronte che svaniscono e l’odore di sangue della terra rossa. Ritiene che il luogo sia artificiale. Parla con Noa delle intenzioni nei confronti di Merimbor e dell’alleanza nata durante la fuga.
+
+Dopo la morte della donna dei Corvi Rossi, Ninazù invita tutti a deporre le armi e raccoglie le ceneri con l’aiuto di Tarek. Ricorda di aver perso a sua volta un compagno meno di una luna prima. Propone che, se i talismani funzionano per contatto, tenersi per mano possa mitigare gli effetti del tempo. Riceve la pietra dell’anziano prima del sigillo. Noa lo ringrazia per aver evitato lo scontro. [[Sessione 18#Il prezzo di un istante|La morte al falò]] · [[Sessione 18#Il sigillo di ghiaccio|La proposta]]
+
 - [[Stato attuale#Oltre la fenditura|Dove siamo rimasti]]

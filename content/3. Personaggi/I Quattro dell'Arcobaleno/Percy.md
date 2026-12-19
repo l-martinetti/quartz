@@ -52,4 +52,10 @@ Nella [[Sessione 16#Di nuovo nelle segrete|sessione 16]] chiede conto della mort
 
 Nella [[Sessione 17|sessione 17]] esce dalle segrete e si arma con due spade comuni. Incontra [[Vael-korun|Vael-Korun]] in compagnia di [[Capitano Kurose|Kurose]] e del [[Il Gufo|Gufo]]. Vael riconosce in lui un fuoco derivato da uno dei Fuochi Antichi. Teren lo sottrae alla sua presa sciogliendo il patto con [[Malakor]]. Percy è il primo del secondo gruppo a varcare lo squarcio.
 
+## Nella landa del tempo
+
+Nella [[Sessione 18#Percy e il segreto dei Fuochi|sessione 18]] Percy parla in privato con Teren dei Fuochi Antichi e teme per la propria sicurezza se i superiori del Dragone dovessero scoprire la sua natura. Propone di fargli dimenticare l’informazione. Teren gli dice che prima o poi dovrà scegliere da che parte stare.
+
+Al falò Percy prende in prestito il talismano di una donna dei Corvi Rossi per studiarlo. Lei muore invecchiando improvvisamente prima che le venga restituito. Percy sostiene che stava cercando di riprodurre le pietre per salvare tutti. Dopo il sigillo di ghiaccio dei tre superstiti, propone di raggiungere Merimbor e tornare successivamente a recuperarli. [[Sessione 18#Il prezzo di un istante|La morte della donna]] · [[Sessione 18#Verso la statua|La ripartenza]]
+
 - [[Stato attuale#Oltre la fenditura|Dove siamo rimasti]]

@@ -15,3 +15,7 @@ Nella [[Sessione 14#Il registro e il biglietto|sessione 14]], il registro con i 
 - [[Sessione 11#Quattro lanterne|La scena nella cronaca]]
 - [[Sessione 13#Il requiem di Aran|Il requiem di Aran]]
 
+## La donna nella landa
+
+Nella [[Sessione 18#Gli avventurieri al falò|sessione 18]] Noa riconosce una maschera dei Corvi Rossi alla cintura di una donna con il mantello rosso, partita da Forte Victoria insieme a tre avventurieri. Rimasta priva del talismano che la proteggeva dal tempo della landa, la donna invecchia in un istante e muore. Noa conserva un frammento del suo mantello da riportare alla famiglia o a un superiore. [[Sessione 18#Il prezzo di un istante|La morte al falò]]
+

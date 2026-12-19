@@ -31,11 +31,20 @@ Verral studia la fenditura per capire che cosa ci sia dall’altro lato e dice c
 
 Dopo aver visto il serpente nero, Verral ritiene che Merimbor possa aiutarla ad aprire il passaggio. Nei sogni compariva anche un pugnale, di cui Merimbor le mostra il segno sull’addome. Teren, dal canto suo, vuole raggiungere la fenditura con Merimbor per un rituale nell’ambito di un’operazione che mira a chiuderla. Le intenzioni di Verral e Teren sono note a personaggi diversi. [[Sessione 16#Merimbor davanti a Kurose e Verral|La proposta a Merimbor]] · [[Sessione 16#L’incarico di Noa|Il compito di Noa]]
 
-Merimbor ha immerso il braccio nella fenditura e ne è uscita una donna evanescente, la [[Magister di Ammaliamento]] dell’Accademia Fuori dal Tempo. La figura ha invitato lui e Verral a seguirla come apprendisti. L’altro gruppo ha intravisto un edificio fra le stelle dopo aver attraversato lo stesso varco. Che cosa intende insegnare ai due apprendisti e dove conduce il passaggio? [[Sessione 17#La scelta di Merimbor|La partenza di Merimbor e Verral]] · [[Sessione 17#La seconda traversata|La seconda traversata]]
+Merimbor ha immerso il braccio nella fenditura e ne è uscita una donna evanescente, la [[Magister di Ammaliamento]] dell’Accademia Fuori dal Tempo. La figura ha invitato lui e Verral a seguirla come apprendisti. Oltre lo squarcio entrambi i gruppi hanno trovato una landa di terra rossa, con un edificio fra le stelle. Resta da chiarire il rapporto fra quel luogo, l’edificio e il portale delle miniere. [[Sessione 17#La scelta di Merimbor|La partenza di Merimbor e Verral]] · [[Sessione 18#La landa oltre la fenditura|L’arrivo nella landa]]
+
+## La landa e le prove dell’Accademia
+
+- **Le interferenze temporali.** Le figure compaiono e svaniscono, come il viandante dai tratti draconici. La Magister dice che le apparizioni potrebbero provenire dal passato o dal futuro. Chi è il viandante e come si può attraversare la landa? [[Sessione 18#I talismani e la prima prova|La visione di Noa e Ninazù]] · [[Sessione 18#L’ingresso della tomba|Le spiegazioni della Magister]]
+- **I talismani e i superstiti.** Le pietre sembrano proteggere dall’invecchiamento improvviso. La funzione delle incisioni, il funzionamento per contatto ipotizzato da Ninazù e l’efficacia del sigillo di ghiaccio restano da verificare. I tre avventurieri congelati attendono di essere recuperati. Chi li ha trascinati nel lago sotterraneo e perché avevano con sé i talismani? [[Sessione 18#Gli avventurieri al falò|Il racconto degli avventurieri]] · [[Sessione 18#Il sigillo di ghiaccio|Il sigillo]]
+- **Il rettore, la bussola e la tomba.** Merimbor ha sacrificato i ricordi della famiglia per ottenere la bussola che guida gli apprendisti alle spoglie da recuperare. Chi è sepolto nella tomba, perché l’Accademia vuole recuperarne i resti e quale interesse ha il rettore nel percorso di Merimbor? [[Sessione 18#Il prezzo della bussola|Il sacrificio]] · [[Sessione 18#L’ingresso della tomba|La seconda prova]]
+- **Il riflesso e le piume bianche.** Qual è la natura della figura identica a Merimbor che lo ha lasciato entrare nel tempio? Chi è la creatura non umana apparsa alla chiusura del portone? [[Sessione 18#Il confronto con il riflesso|Il confronto]] · [[Sessione 18#Le piume bianche|La scena finale]]
 
 ## Il fuoco di Percy
 
 Vael riconosce in [[Percy]] un fuoco derivato da uno dei Fuochi Antichi e sostiene che Percy gli serva per una guerra più grande. Che natura ha quel fuoco e che ruolo intende assegnargli Vael? [[Sessione 17#Il fuoco di Percy|L’incontro con Vael]]
+
+Teren ricorda di aver udito, poco dopo la cerimonia dei Dragoni, una conversazione sul ritorno di alcuni Fuochi destinati a sconvolgere il mondo. Ha avvertito Percy che prima o poi dovrà scegliere da che parte stare. Chi potrebbe fronteggiare quei Fuochi e quali conseguenze avrebbe per Percy la scoperta della sua natura da parte dei superiori di Teren? [[Sessione 18#Percy e il segreto dei Fuochi|Il colloquio privato]]
 
 ## La spedizione e le altre piste
 

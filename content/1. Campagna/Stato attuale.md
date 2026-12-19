@@ -2,27 +2,39 @@
 title: Stato attuale — I Quattro dell'Arcobaleno
 ---
 
-*Ultimo punto documentato: fine della [[Sessione 17|sessione 17]].*
+*Ultimo punto documentato: fine della [[Sessione 18|sessione 18]].*
 
 ## Oltre la fenditura
 
-[[Percy]], [[Ninazù]], [[Teren]] e [[Noa]] hanno attraversato la fenditura mentre [[Vael-korun|Vael]] e le [[Membra di Nuros]] avanzavano. Percy è passato per primo. [[Famfrit]], l’evocazione di ghiaccio di Teren, ha alzato un muro a copertura della ritirata. Alle loro spalle, il [[Il Gufo|Gufo]] ha decapitato [[Malakor]] dopo che Teren aveva sciolto il patto con il demone.
+[[Percy]], [[Ninazù]], [[Teren]] e [[Noa]] si trovano in una landa di terra rossa con un edificio fra le stelle. Il passaggio attraverso cui sono arrivati si è richiuso. Il tempo scorre in modo caotico e chi rimane senza talismano può invecchiare e morire in un istante. I due gruppi hanno visto la stessa figura draconica e Noa e Ninazù hanno assistito a un frammento di ciò che accadrà a Merimbor.
 
-**Il passaggio si è richiuso dietro di loro.** Fra le stelle hanno intravisto un edificio lontano, simile a una scuola o a un’accademia. Il ricongiungimento con Merimbor e Verral resta da giocare.
+Noa ha raccolto lo stemma degli Auglamyr lasciato da Merimbor. Dopo la morte di una donna dei [[Corvi Rossi]], Teren e [[Famfrit]] hanno sigillato nel ghiaccio i tre avventurieri superstiti, nella speranza di proteggerli dal tempo. Il gruppo ha ottenuto talismani e si è impegnato a tornare per loro. Noa conserva un frammento del mantello della defunta da riportare alla famiglia o al suo superiore.
 
-- [[Sessione 17#La seconda traversata|La traversata e il punto di ripresa]]
+**I quattro sono in cammino verso la statua bianca**, alla ricerca di Merimbor e di una via d’uscita. Il ricongiungimento resta da giocare.
+
+- [[Sessione 18#Il sigillo di ghiaccio|I tre avventurieri nel ghiaccio]]
+- [[Sessione 18#Verso la statua|La posizione del secondo gruppo]]
 
 ## Merimbor e Verral
 
-[[Merimbor]] ha immerso il braccio nella fenditura mentre Teren preparava il rituale per sigillarla. Lo squarcio si è allargato e ne è uscita la [[Magister di Ammaliamento]] dell’Accademia Fuori dal Tempo. La figura ha fatto sedere Teren e ha restituito, per un istante, l’aspetto di carne umana al braccio di [[Istria Verral|Verral]]. Merimbor e Verral l’hanno seguita oltre il passaggio come apprendisti. L’ultima scena mostra ciò che intravede il secondo gruppo. La destinazione di Merimbor e Verral resta da vedere.
+[[Merimbor]] e [[Istria Verral|Verral]] seguono la [[Magister di Ammaliamento]] per una prova di ammissione all’Accademia Fuori dal Tempo. Devono recuperare le spoglie conservate in una tomba. Per ottenere la bussola che indica il cammino, Merimbor ha sacrificato i ricordi della sua famiglia. Ricorda ancora le conoscenze magiche, i viaggi, Rexyra e i propri compagni.
 
-- [[Sessione 17#La scelta di Merimbor|La scelta di Merimbor e Verral]]
+Alla soglia della tomba ha affrontato una figura identica a sé stesso, con un bagliore nero nelle orbite, e ha ribadito di voler proseguire seguendo le proprie emozioni. Il portone si è aperto.
+
+**Il punto di ripresa è all’ingresso del tempio.** Mentre Merimbor avanza nel corridoio e il portone si richiude, cadono delle piume bianche e compare una creatura non umana dal sorriso scomposto, intenzionata a depredare il tempio.
+
+- [[Sessione 18#Il prezzo della bussola|Il sacrificio di Merimbor]]
+- [[Sessione 18#Il confronto con il riflesso|La seconda prova]]
+- [[Sessione 18#Le piume bianche|La scena finale]]
 
 ## Percy e Vael
 
 Prima di attraversare, Percy aveva cercato una via di fuga nel corridoio e si era imbattuto in [[Capitano Kurose|Kurose]], [[Vael-korun|Vael]] e il [[Il Gufo|Gufo]]. Vael ha riconosciuto in Percy **un fuoco derivato da uno dei Fuochi Antichi**. Teren lo ha sottratto alla presa di Vael sciogliendo il patto con Malakor. Percy ha preso due spade comuni al corpo di guardia. Le sue spade di famiglia restano da recuperare.
 
+Nella landa Percy ha parlato in privato con Teren, che ricorda una conversazione avvenuta poco dopo la cerimonia dei Dragoni su alcuni Fuochi destinati a tornare e sconvolgere il mondo. Percy teme le conseguenze se l’Impero scoprisse la sua natura. Teren gli ha detto che dovrà scegliere da che parte stare.
+
 - [[Sessione 17#Il fuoco di Percy|L’incontro con Vael]]
+- [[Sessione 18#Percy e il segreto dei Fuochi|Il colloquio con Teren]]
 
 ## Elias dopo l’agguato
 
@@ -75,4 +87,4 @@ Percy voleva tornare dalle [[Lame Selvagge|Lame Selvagge]] a [[5. Luoghi/Eupharo
 
 - [[Luoghi di interesse di Veldmark|Luoghi di interesse di Veldmark]]
 - [[Piste aperte|Piste e domande aperte]]
-- [[Sessione 17|Cronaca della sessione 17]]
+- [[Sessione 18|Cronaca della sessione 18]]

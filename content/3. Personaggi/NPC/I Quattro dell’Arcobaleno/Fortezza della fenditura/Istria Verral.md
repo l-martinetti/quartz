@@ -17,3 +17,7 @@ Mostra il braccio a [[Ninazù]] e dice che il suo aspetto è cambiato. Si conged
 ## Oltre la fenditura
 
 Nella [[Sessione 17#Merimbor apre il passaggio|sessione 17]], la [[Magister di Ammaliamento]] sfiora il braccio di Verral, che per un istante riacquista l’aspetto di carne umana. Verral intravede la possibilità di una cura e segue la Magister oltre la fenditura insieme a [[Merimbor]], come sua apprendista.
+
+Nella [[Sessione 18#I talismani e la prima prova|sessione 18]] riceve dalla Magister un talismano per proteggersi dagli effetti del tempo. Assiste al sacrificio con cui Merimbor ottiene la bussola e alla comparsa del viandante draconico. Segue l’elfo fino all’ingresso della tomba, dove si prepara ad avanzare nel corridoio.
+
+- [[Stato attuale#Merimbor e Verral|Dove siamo rimasti]]

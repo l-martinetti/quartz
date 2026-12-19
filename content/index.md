@@ -9,13 +9,13 @@ title: L’Eco dei Fuochi Antichi
 Benvenuti nell’archivio della campagna e della sua ambientazione. Qui trovate luoghi, NPC, creature, organizzazioni e ricordi delle sessioni, con le distinzioni tra ciò che è stato **osservato**, ciò che resta **da confermare** e ciò che è conosciuto dello sfondo di gioco.
 
 > [!info] Dove siamo rimasti · I Quattro dell'Arcobaleno
-> **La fenditura si è richiusa alle spalle del gruppo.** [[Merimbor]] e [[Istria Verral|Verral]] hanno seguito la [[Magister di Ammaliamento]]. [[Percy]], [[Ninazù]], [[Noa]] e [[Teren]] sono passati più tardi e hanno intravisto un edificio fra le stelle.
+> **I due gruppi sono ancora separati in una landa dove il tempo è caotico.** [[Merimbor]] ha sacrificato i ricordi della famiglia per ottenere una bussola e, con [[Istria Verral|Verral]] e la [[Magister di Ammaliamento]], ha raggiunto una tomba. [[Percy]], [[Ninazù]], [[Noa]] e [[Teren]] hanno lasciato tre avventurieri sigillati nel ghiaccio e si dirigono verso una statua bianca. La sessione si chiude con una creatura sconosciuta all’ingresso del tempio.
 
 ## Prima della prossima sessione
 
-- [[Stato attuale|Riprendi il filo]] — i due gruppi oltre la fenditura.
-- [[Sessione 17|Leggi la sessione 17]] — dall’assalto alla fortezza alla traversata della fenditura.
-- [[Piste aperte|Segui le piste]] — il fuoco di Percy, Vael e gli apprendisti della Magister.
+- [[Stato attuale|Riprendi il filo]] — le due spedizioni nella landa e il punto di ripresa.
+- [[Sessione 18|Leggi la sessione 18]] — dai talismani alla seconda prova di Merimbor.
+- [[Piste aperte|Segui le piste]] — il tempo nella landa, i Fuochi e la tomba.
 
 ## Apri l’atlante
 

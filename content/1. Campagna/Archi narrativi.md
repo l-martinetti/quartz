@@ -37,6 +37,10 @@ Nella [[Sessione 16|sessione 16]] Merimbor arriva alla fortezza, parla con Kuros
 
 Nella [[Sessione 17|sessione 17]] la flotta di Hamonet attacca la fortezza mentre Teren e Noa raggiungono i prigionieri. Nella camera della fenditura, Merimbor allarga il passaggio e segue la [[Magister di Ammaliamento]] insieme a Verral. Vael riconosce in Percy un fuoco derivato da uno dei Fuochi Antichi. Teren lo sottrae a Vael sciogliendo il patto con [[Malakor]]. Percy, Ninazù, Noa e Teren attraversano a loro volta lo squarcio, che si richiude dietro di loro.
 
+### La terra del tempo spezzato
+
+Nella [[Sessione 18|sessione 18]] i due gruppi si ritrovano separati in una landa di terra rossa dove il tempo scorre in modo caotico. Merimbor e Verral affrontano i primi passi della prova per l’Accademia Fuori dal Tempo. Merimbor sacrifica i ricordi familiari per una bussola che li guida verso una tomba e affronta un proprio doppio davanti all’ingresso. Percy, Ninazù, Noa e Teren incontrano quattro avventurieri. Una di loro muore invecchiando istantaneamente mentre è priva di talismano. Teren sigilla i superstiti in un cristallo di ghiaccio e il gruppo si dirige verso la statua. La cronaca si chiude con Merimbor davanti a una creatura sconosciuta fra le piume bianche.
+
 ## Gli Amici di GoatPeak · Le vie degli Eroi
 
 ### La Ferita nel Cielo

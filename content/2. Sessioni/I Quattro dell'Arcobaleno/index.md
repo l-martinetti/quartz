@@ -22,8 +22,9 @@ La compagnia dei Quattro dell'Arcobaleno si è formata con [[Elias]], [[Merimbor
 | 15       | [[Sessione 15]]      | La fortezza della fenditura |
 | 16       | [[Sessione 16]]      | Alla vigilia dell’assalto |
 | 17       | [[Sessione 17]]      | Oltre la fenditura        |
+| 18       | [[Sessione 18]]      | La terra del tempo spezzato |
 
 - [[Stato attuale|Stato attuale]]
-- [[Sessione 17#Ripresa rapida|Ultima giocata: sessione 17]]
+- [[Sessione 18#Ripresa rapida|Ultima giocata: sessione 18]]
 - [[Piste aperte|Piste e domande aperte]]
 - [[8. Bestiario/I Quattro dell'Arcobaleno/index|Bestiario dei Quattro dell’Arcobaleno]]

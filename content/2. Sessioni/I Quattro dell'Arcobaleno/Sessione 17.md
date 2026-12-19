@@ -99,5 +99,6 @@ Teren dice che gli incantesimi di spostamento non funzionano e indica la fenditu
 Percy si lancia per primo nella fenditura. Anche Teren, Noa e Ninazù la attraversano. Una luce accecante li investe e il passaggio si richiude dietro di loro. In alto, fra le stelle, scorgono un edificio lontano, come incastonato nel cielo. Potrebbe essere una scuola o un’accademia. La sessione termina su quella vista. L’arrivo di Merimbor e Verral dall’altra parte resta da vedere.
 
 - [[Sessione 16|Sessione 16]]
+- [[Sessione 18|Sessione 18]]
 - [[Stato attuale|Stato attuale]]
 - [[Piste aperte|Piste e domande aperte]]

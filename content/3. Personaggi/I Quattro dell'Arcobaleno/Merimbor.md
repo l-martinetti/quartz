@@ -50,4 +50,10 @@ Nella [[Sessione 16#Merimbor davanti a Kurose e Verral|sessione 16]] raggiunge i
 
 Nella [[Sessione 17#Merimbor apre il passaggio|sessione 17]] lascia le segrete con Teren e raggiunge la camera della fenditura. Mentre Teren prepara la chiusura, Merimbor immerge il braccio nello squarcio. Il passaggio si allarga e ne esce la [[Magister di Ammaliamento]] dell’Accademia Fuori dal Tempo. Merimbor accetta il suo invito e la segue oltre la fenditura insieme a Verral.
 
+## Le prove dell’Accademia
+
+Nella [[Sessione 18#I talismani e la prima prova|sessione 18]] Merimbor e Verral ricevono i talismani della Magister e apprendono che devono recuperare le spoglie conservate in una tomba. Per ottenere la [[Sessione 18#Il prezzo della bussola|bussola]] che ne indica la posizione, Merimbor sacrifica i ricordi della famiglia. Conserva le conoscenze magiche, i ricordi dei viaggi e dei compagni.
+
+All’ingresso della tomba incontra un [[Sessione 18#Il confronto con il riflesso|doppio]] che ha rinunciato alle emozioni legate alla condizione di chi è soggetto al tempo. Merimbor ribadisce di voler proseguire il proprio cammino seguendo ciò che prova. Superato il confronto, entra nel tempio e assiste alla comparsa della creatura fra le piume bianche.
+
 - [[Stato attuale#Merimbor e Verral|Dove siamo rimasti]]
